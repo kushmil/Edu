@@ -1086,7 +1086,8 @@ function cardS(){
 
 function orderPm(ch){
   var pm=getPm(cbg);if(!pm||!cur)return;
-  var msg="Hello @anshu.cq! मुझे ₹50 वाला VIP Premium Card PDF (PEN + APAAR ID के साथ) चाहिए।\n\n"+
+  var hd=ch==="tg"?"@eiqza":"@anshu.cq";
+  var msg="Hello "+hd+"! मुझे ₹50 वाला VIP Premium Card PDF (PEN + APAAR ID के साथ) चाहिए।\n\n"+
     "• VIP Theme: "+pm.name+" ("+pm.tag+")\n"+
     "• Student Name: "+tc(cur[0])+" (Blue Tick ✓)\n"+
     "• Father's Name: "+tc(cur[1])+"\n"+
